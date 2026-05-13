@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.ProductController">
+    <Label text="Справочник товаров"/>
+    <TableView fx:id="adminProductTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="ID" fx:id="idCol"/>
+            <TableColumn text="Название" fx:id="nameCol"/>
+            <TableColumn text="Описание" fx:id="descCol"/>
+            <TableColumn text="Цена" fx:id="priceCol"/>
+            <TableColumn text="Кол-во" fx:id="qtyCol"/>
+        </columns>
+    </TableView>
+    <HBox spacing="5">
+        <TextField fx:id="nameField" promptText="Название"/>
+        <TextField fx:id="descField" promptText="Описание"/>
+        <TextField fx:id="priceField" promptText="Цена"/>
+        <TextField fx:id="qtyField" promptText="Начальное кол-во"/>
+        <Button text="Добавить" onAction="#handleAddProduct"/>
+    </HBox>
+    <HBox spacing="5">
+        <TextField fx:id="editNameField" promptText="Новое название"/>
+        <TextField fx:id="editDescField" promptText="Новое описание"/>
+        <TextField fx:id="editPriceField" promptText="Новая цена"/>
+        <Button text="Обновить выбранный" onAction="#handleUpdateProduct"/>
+    </HBox>
+    <Label fx:id="messageLabel"/>
+</VBox>

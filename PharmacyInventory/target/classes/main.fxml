@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane fx:id="tabPane" xmlns="http://javafx.com/javafx"
+         xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.MainController">
+    <Tab text="Склад" closable="false">
+        <VBox spacing="10">
+            <TableView fx:id="productTable" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </Tab>
+    <Tab text="Поступление товара" closable="false">
+        <fx:include source="incoming_tab.fxml"/>
+    </Tab>
+    <!-- Для администратора добавим вкладки динамически в контроллере -->
+</TabPane>

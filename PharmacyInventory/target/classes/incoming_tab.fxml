@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.IncomingController">
+    <Label text="Приёмка товара"/>
+    <ComboBox fx:id="productCombo" promptText="Выберите товар"/>
+    <TextField fx:id="quantityField" promptText="Количество"/>
+    <DatePicker fx:id="expirationDatePicker" promptText="Срок годности"/>
+    <Button text="Записать поступление" onAction="#handleAddIncoming"/>
+    <Label fx:id="messageLabel" textFill="green"/>
+</VBox>

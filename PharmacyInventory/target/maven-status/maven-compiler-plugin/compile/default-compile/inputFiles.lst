@@ -1,0 +1,13 @@
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/com/pharmacy/Main.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/controllers/IncomingController.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/controllers/LoginController.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/controllers/MainController.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/controllers/ProductController.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/controllers/RegisterController.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/dao/IncomingDAO.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/dao/ProductDAO.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/dao/UserDAO.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/models/Incoming.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/models/Product.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/models/User.java
+/home/denis/Projects/Java/PharmacyInventory/src/main/java/utils/DatabaseConnection.java
